@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atrabryggeri.no/sitemap.xml

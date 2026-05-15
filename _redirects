@@ -1,0 +1,11 @@
+# Cloudflare Pages redirects
+# https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Force apex (production): redirect www to apex.
+# Uncomment after you've connected the custom domain.
+# https://www.atrabryggeri.no/*  https://atrabryggeri.no/:splat  301
+
+# Legacy / common typos
+/atra/*   /:splat   301
+/no/*     /:splat   301
+/en/*     /?lang=en 301

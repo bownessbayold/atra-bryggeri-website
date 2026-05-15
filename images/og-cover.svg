@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B3744"/>
+      <stop offset="60%" stop-color="#1F4D5C"/>
+      <stop offset="100%" stop-color="#3A6478"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <path d="M0 380 L160 320 L320 360 L520 280 L720 340 L900 270 L1080 320 L1200 290 L1200 630 L0 630 Z" fill="#1a2530" opacity="0.85"/>
+  <path d="M0 470 L220 390 L380 440 L560 300 L740 420 L900 370 L1080 440 L1200 410 L1200 630 L0 630 Z" fill="#2B3744"/>
+  <g stroke="#C9A24A" stroke-width="2" opacity="0.5" fill="none">
+    <line x1="560" y1="300" x2="640" y2="630"/>
+    <line x1="580" y1="312" x2="668" y2="630"/>
+    <line x1="600" y1="324" x2="696" y2="630"/>
+  </g>
+  <rect x="0" y="540" width="1200" height="90" fill="#1F4D5C"/>
+  <text x="80" y="280" font-family="Cormorant Garamond, Georgia, serif" font-size="180" fill="#F3EFE6" font-weight="600">Atrå</text>
+  <text x="84" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="8" fill="#C9A24A">B R Y G G E R I  ·  T I N N  ·  T E L E M A R K</text>
+  <text x="80" y="500" font-family="Cormorant Garamond, Georgia, serif" font-size="36" font-style="italic" fill="#F3EFE6">Håndverksøl med fjellet i nakken</text>
+  <text x="80" y="540" font-family="Cormorant Garamond, Georgia, serif" font-size="36" font-style="italic" fill="#F3EFE6">og kraftverket i hjertet.</text>
+</svg>

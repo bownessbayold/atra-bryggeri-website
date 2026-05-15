@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120">
+  <g fill="none" stroke="#1F4D5C" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="60" cy="60" r="44"/>
+    <path d="M28 92 L60 28 L92 92 Z"/>
+    <path d="M44 92 L60 60 L76 92"/>
+  </g>
+  <circle cx="60" cy="76" r="5" fill="#C9A24A"/>
+  <text x="124" y="68" font-family="Cormorant Garamond, Georgia, serif" font-size="56" fill="#2B3744" font-weight="600">Atrå</text>
+  <text x="125" y="92" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#5a6573">B R Y G G E R I</text>
+</svg>
